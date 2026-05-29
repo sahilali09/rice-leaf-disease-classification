@@ -1,0 +1,27 @@
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Dataset Files
+*.zip
+*.tar.gz
+*.7z
+
+# Ignore dataset contents but keep folder structure
+data/*
+!data/.gitkeep
+
+# Ignore model weights but keep folder structure
+models/*
+!models/.gitkeep
+
+# Ignore trained model files
+*.h5
+*.hdf5
+*.keras
+*.pb
